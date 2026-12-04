@@ -1,0 +1,21 @@
+{
+  "company_id": "DEMO",
+  "sources": {
+    "demo_policy": {"title": "示例公司费用报销制度", "text": "办公用品单项报销限额为人民币200元。"}
+  },
+  "required_checks": {"general": ["office_cap"]},
+  "rules": [{
+    "id": "office_cap_demo",
+    "check_id": "office_cap",
+    "category": "general",
+    "source_id": "demo_policy",
+    "quote": "办公用品单项报销限额为人民币200元。",
+    "locator": "第1条",
+    "effective_from": "2026-01-01",
+    "when": {"currency": "CNY", "expense_type": "office"},
+    "field": "amount",
+    "operator": "max",
+    "value": "200.00",
+    "label": "办公用品单项报销限额"
+  }]
+}

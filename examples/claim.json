@@ -1,0 +1,35 @@
+{
+  "id": "DEMO-20261012-01",
+  "company_id": "DEMO",
+  "currency": "CNY",
+  "claim_total": "180.00",
+  "submitted_at": "2026-10-12T10:00:00+08:00",
+  "claimant": {"id": "E01", "name": "示例员工", "department": "行政", "grade": "专员"},
+  "buyer_profiles": [{"name": "示例公司", "tax_id": "DEMO-TAX"}],
+  "invoices": [{
+    "id": "I1",
+    "number": "DEMO-001",
+    "type": "电子普通发票",
+    "invoice_date": "2026-10-09",
+    "seller_name": "示例供应商",
+    "buyer_name": "示例公司",
+    "buyer_tax_id": "DEMO-TAX",
+    "currency": "CNY",
+    "amount": "180.00",
+    "source": "示例票据第1页",
+    "official_status": "正常",
+    "official_status_source": "示例查验回执第1页"
+  }],
+  "lines": [{
+    "id": "L1",
+    "category": "办公费",
+    "purpose": "购买打印纸",
+    "amount": "180.00",
+    "occurred_at": "2026-10-09",
+    "evidence_refs": ["示例费用明细第1行", "示例签收单第1页"],
+    "fact_status": "confirmed",
+    "invoice_ids": ["I1"],
+    "invoice_match": "matched",
+    "facts": {}
+  }]
+}
